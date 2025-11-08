@@ -1,0 +1,79 @@
+Project Name:
+
+Titanic Survival Analysis & Visualization 🚢📊
+
+Project Objective:
+
+The goal of this project is to explore the Titanic dataset, perform basic data cleaning, calculate statistics, and visualize patterns in the data. You will learn Python, Pandas, NumPy, Matplotlib, Seaborn, and basic data science concepts.
+
+By the end, you will be able to:
+
+Handle real-world data with missing values.
+
+Calculate mean, median, variance, and other statistics.
+
+Visualize relationships between features like Age, Gender, Passenger Class, and Survival.
+
+Gain insights into survival patterns on the Titanic.
+
+Dataset:
+
+Name: Titanic Dataset
+
+Source: Kaggle Titanic Dataset CSV
+
+Description:
+| Column | Meaning |
+|--------|--------|
+| PassengerId | Unique ID of passenger |
+| Survived | 0 = No, 1 = Yes |
+| Pclass | Passenger Class (1st, 2nd, 3rd) |
+| Name | Passenger Name |
+| Sex | Gender |
+| Age | Age of passenger |
+| SibSp | Number of siblings/spouses aboard |
+| Parch | Number of parents/children aboard |
+| Ticket | Ticket number |
+| Fare | Ticket fare |
+| Cabin | Cabin number |
+| Embarked | Port of Embarkation (C, Q, S) |
+
+Project Steps Overview:
+
+Load & Explore Dataset
+
+Read CSV, check columns, missing values, and data types.
+
+Data Cleaning
+
+Fill missing Age values with mean.
+
+Fill missing Embarked values with mode.
+
+Drop unnecessary columns like Cabin, Ticket, Name.
+
+Data Analysis & Statistics
+
+Count passengers by class and survival.
+
+Calculate survival rates by Gender, Class, Age group.
+
+Compute mean, median, variance of Age and Fare.
+
+Visualization
+
+Bar plot: Survival by Pclass
+
+Count plot: Survival by Gender
+
+Histogram: Age distribution
+
+Heatmap: Correlation between numeric features
+
+Insights & Conclusion
+
+Women had higher survival rates than men.
+
+1st class passengers survived more.
+
+Most passengers were 3rd class.
